@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: pixora-web
+    runtime: python
+    buildCommand: python ambil_model.py
+    startCommand: python app.py
+    plan: free

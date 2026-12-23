@@ -1,0 +1,9 @@
+isnet-u8.onnx: model ISNet "general use" dari proyek DIS (https://github.com/xuebinqin/DIS), lisensi Apache-2.0,
+diunduh dari https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx
+lalu dikompres ke 8-bit (onnxruntime quantize_dynamic).
+
+upscale-x4.onnx: realesr-general-x4v3 dari https://github.com/xinntao/Real-ESRGAN (BSD-3-Clause, (c) 2021 Xintao Wang),
+dikonversi dari .pth ke ONNX.
+
+whisper-*: Whisper (https://github.com/openai/whisper, MIT) versi ONNX int8 dari https://github.com/k2-fsa/sherpa-onnx.
+Diunduh oleh ambil_model.py.
